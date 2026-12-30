@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BorrowerOps | Servicing desk</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/console.js"></script>
+</head>
+<body>
+<header><strong><svg viewBox="0 0 32 32" width="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#156756"/><path d="M9 7v18h9a5 5 0 0 0 0-10H9m5-8h2a4 4 0 0 1 0 8" fill="none" stroke="white" stroke-width="3"/></svg>BorrowerOps</strong>
+<nav><button id="inbox">Inbox</button><button id="queue">Approvals</button><button id="audit">Compliance</button></nav>
+<small>Synthetic demo</small></header>
+<main>
+<div class="row"><h1 id="title">Servicing inbox</h1><button id="refresh">Refresh</button></div>
+<p id="error" role="alert"></p>
+<div class="layout">
+<aside><input type="search" id="search" placeholder="Search messages or loan ID" aria-label="Search messages or loan ID"><div id="list"></div></aside>
+<article id="detail">Loading cases…</article>
+</div>
+<footer>Simulation only · No messages sent or live accounts changed</footer>
+</main>
+</body></html>
